@@ -6,8 +6,7 @@ This repository contains a comprehensive WCAG 2.1 AA compliance audit and docume
 
 - **WCAG_Compliance_Documentation.pdf** - Complete accessibility audit report
 - **WCAG_Compliance_Documentation.md** - Markdown version of the report
-- **code-snippets/** - Extracted accessibility implementation examples
-- **screenshots/** - UI pattern screenshots with accessibility annotations
+- **source-project/** - Complete Next.js source code of the audited project
 
 ## 🎯 Project Overview
 
@@ -80,9 +79,20 @@ This documentation serves as:
 - **Testing playbook** for manual and automated validation
 - **WCAG compliance checklist** for similar projects
 
+## 🚀 Running the Project
+
+To run the audited Screen Reader Demo Portal locally:
+
+```bash
+cd source-project
+npm install
+npm run dev
+```
+
+The application will be available at `http://localhost:3000`
+
 ## 🔗 Related Resources
 
-- [Original Project Repository](https://github.com/emmanuelrodriguez/screen-reader-demo-portal)
 - [WCAG 2.1 Guidelines](https://www.w3.org/WAI/WCAG21/quickref/)
 - [ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg/)
 
